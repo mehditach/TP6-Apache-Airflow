@@ -1,0 +1,14 @@
+[2026-06-24T13:09:47.325+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: pipeline_inscription_etudiants.nettoyage_donnees manual__2026-06-24T13:09:42.470985+00:00 [queued]>
+[2026-06-24T13:09:47.338+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: pipeline_inscription_etudiants.nettoyage_donnees manual__2026-06-24T13:09:42.470985+00:00 [queued]>
+[2026-06-24T13:09:47.339+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 1
+[2026-06-24T13:09:47.359+0000] {taskinstance.py:2191} INFO - Executing <Task(PythonOperator): nettoyage_donnees> on 2026-06-24 13:09:42.470985+00:00
+[2026-06-24T13:09:47.364+0000] {standard_task_runner.py:60} INFO - Started process 1334 to run task
+[2026-06-24T13:09:47.370+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'pipeline_inscription_etudiants', 'nettoyage_donnees', 'manual__2026-06-24T13:09:42.470985+00:00', '--job-id', '20', '--raw', '--subdir', 'DAGS_FOLDER/pipeline_inscription_etudiants.py', '--cfg-path', '/tmp/tmp5a24jj3z']
+[2026-06-24T13:09:47.374+0000] {standard_task_runner.py:88} INFO - Job 20: Subtask nettoyage_donnees
+[2026-06-24T13:09:47.441+0000] {task_command.py:423} INFO - Running <TaskInstance: pipeline_inscription_etudiants.nettoyage_donnees manual__2026-06-24T13:09:42.470985+00:00 [running]> on host 4124d418cbf5
+[2026-06-24T13:09:47.530+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='pipeline_inscription_etudiants' AIRFLOW_CTX_TASK_ID='nettoyage_donnees' AIRFLOW_CTX_EXECUTION_DATE='2026-06-24T13:09:42.470985+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-06-24T13:09:42.470985+00:00'
+[2026-06-24T13:09:47.532+0000] {logging_mixin.py:188} INFO - Nettoyage des donnees
+[2026-06-24T13:09:47.532+0000] {python.py:201} INFO - Done. Returned value was: None
+[2026-06-24T13:09:47.542+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=pipeline_inscription_etudiants, task_id=nettoyage_donnees, execution_date=20260624T130942, start_date=20260624T130947, end_date=20260624T130947
+[2026-06-24T13:09:47.585+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-06-24T13:09:47.618+0000] {taskinstance.py:3280} INFO - 2 downstream tasks scheduled from follow-on schedule check
